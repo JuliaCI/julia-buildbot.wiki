@@ -1,1 +1,1 @@
-Welcome to the julia-buildbot wiki!
+This repository contains everything there is to do with buildbot configuration.  I suggest you check out [[Buildbot configuration|Buildbot-configuration]], as it has most of the good stuff on this wiki.
